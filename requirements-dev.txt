@@ -1,8 +1,8 @@
 -r requirements.txt
 camelot-py==2.2.0
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 opencv-python==5.1.0.95
 pip-check-updates==0.29.0
-seleniumbase==4.59.2
-stats-can==3.3.0
+seleniumbase==4.60.0
+stats-can==3.3.2
 tqdm==4.70.1
